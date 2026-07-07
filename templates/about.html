@@ -1,0 +1,63 @@
+{% extends "base.html" %} {% block title %} About {% endblock title %} {% block
+body %}
+
+<div class="container py-5">
+  <div class="text-center mb-5">
+    <h1 class="display-4 fw-bold text-light">About TaskFlow</h1>
+    <p class="lead text-secondary">
+      A simple and efficient task management application built with Flask.
+    </p>
+  </div>
+
+  <div class="card bg-dark border-secondary shadow-lg mb-4">
+    <div class="card-body p-4">
+      <h3 class="text-info mb-3">🚀 Our Mission</h3>
+
+      <p class="text-light">
+        TaskFlow helps you organize your daily tasks in a simple, clean, and
+        efficient way. Whether you're a student, developer, or professional,
+        this application keeps your work organized and easy to manage.
+      </p>
+
+      <hr class="border-secondary" />
+
+      <h3 class="text-info mb-3">✨ Features</h3>
+
+      <div class="row">
+        <div class="col-md-6">
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item bg-dark text-light">✅ Create Tasks</li>
+            <li class="list-group-item bg-dark text-light">✏ Edit Tasks</li>
+            <li class="list-group-item bg-dark text-light">🗑 Delete Tasks</li>
+          </ul>
+        </div>
+
+        <div class="col-md-6">
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item bg-dark text-light">🔍 Search Tasks</li>
+            <li class="list-group-item bg-dark text-light">
+              📱 Responsive Design
+            </li>
+            <li class="list-group-item bg-dark text-light">
+              ⚡ Fast & Lightweight
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="border-secondary" />
+
+      <h3 class="text-info mb-3">💻 Built With</h3>
+
+      <div class="d-flex flex-wrap gap-2">
+        <span class="badge bg-primary p-2">Python</span>
+        <span class="badge bg-success p-2">Flask</span>
+        <span class="badge bg-warning text-dark p-2">Bootstrap</span>
+        <span class="badge bg-info text-dark p-2">SQLite</span>
+        <span class="badge bg-danger p-2">SQLAlchemy</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock body %}
